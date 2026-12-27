@@ -1,0 +1,12 @@
+[
+  { "id": "api-001", "name": "Orders API", "team": "commerce", "basePath": "/orders/v2", "version": "v2", "authType": "OAUTH", "rateLimitPerMinute": 100, "status": "ACTIVE" },
+  { "id": "api-002", "name": "Menus API", "team": "commerce", "basePath": "/menu/v2", "version": "v2", "authType": "OAUTH", "rateLimitPerMinute": 300, "status": "DEPRECATED" },
+  { "id": "api-003", "name": "Objects API", "team": "commerce", "basePath": "/obj/v2", "version": "v2", "authType": "API_KEY", "rateLimitPerMinute": 10, "status": "ACTIVE" },
+  { "id": "api-004", "name": "List API", "team": "commerce", "basePath": "/list/v1.0", "version": "v1.0", "authType": "OAUTH", "rateLimitPerMinute": 600, "status": "ACTIVE" },
+  { "id": "api-005", "name": "Auth API", "team": "commerce", "basePath": "/auth/v2", "version": "v2", "authType": "NONE", "rateLimitPerMinute": 60, "status": "ACTIVE" },
+  { "id": "api-006", "name": "Shipment API", "team": "transport", "basePath": "/shipment/v2", "version": "v2", "authType": "OAUTH", "rateLimitPerMinute": 100, "status": "ACTIVE" },
+  { "id": "api-007", "name": "Delivery API", "team": "transport", "basePath": "/delivery/v1", "version": "v1", "authType": "OAUTH", "rateLimitPerMinute": 300, "status": "DEPRECATED" },
+  { "id": "api-008", "name": "Profiles API", "team": "identity", "basePath": "/profile/v2", "version": "v2", "authType": "OAUTH", "rateLimitPerMinute": 10, "status": "ACTIVE" },
+  { "id": "api-009", "name": "Token API", "team": "identity", "basePath": "/oauth/token/v1", "version": "v1", "authType": "API_KEY", "rateLimitPerMinute": 600, "status": "ACTIVE" },
+  { "id": "api-010", "name": "Auth API", "team": "cloud", "basePath": "/auth/v1", "version": "v1", "authType": "NONE", "rateLimitPerMinute": 60, "status": "ACTIVE" }
+]

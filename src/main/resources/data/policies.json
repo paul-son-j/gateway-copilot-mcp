@@ -1,0 +1,11 @@
+[{ "apiId": "api-001", "requiredScopes": ["orders.read"], "subscriptionRequired": true },
+{ "apiId": "api-002", "requiredScopes": ["menus.read"], "subscriptionRequired": false },
+{ "apiId": "api-003", "requiredScopes": [], "subscriptionRequired": true },
+{ "apiId": "api-004", "requiredScopes": ["list.read", "list.all"], "subscriptionRequired": true },
+{ "apiId": "api-005", "requiredScopes": [], "subscriptionRequired": false },
+{ "apiId": "api-006", "requiredScopes": ["shipment.all"], "subscriptionRequired": true },
+{ "apiId": "api-007", "requiredScopes": ["delivery.read"], "subscriptionRequired": true },
+{ "apiId": "api-008", "requiredScopes": ["profiles.read", "profiles.write"], "subscriptionRequired": false },
+{ "apiId": "api-009", "requiredScopes": [], "subscriptionRequired": true },
+{ "apiId": "api-010", "requiredScopes": [], "subscriptionRequired": false }
+]
