@@ -26,7 +26,7 @@ public class ApiRepository {
     }
 
     @PostConstruct
-    void init(){
+    public void init(){
 
         try (InputStream inputStream = new ClassPathResource("data/apis.json").getInputStream()) {
             this.apis = objectMapper.readValue(inputStream, new TypeReference<List<ApiDefinition>>() {});

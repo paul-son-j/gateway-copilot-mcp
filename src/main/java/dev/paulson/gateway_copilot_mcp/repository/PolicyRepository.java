@@ -29,7 +29,7 @@ public class PolicyRepository {
     }
 
     @PostConstruct
-    void init() {
+    public void init() {
         try (InputStream inputStream = new ClassPathResource("data/policies.json").getInputStream()) {
             List<ApiPolicy> rows = objectMapper.readValue(inputStream, new TypeReference<List<ApiPolicy>>() {});
             this.policies = rows.stream()
