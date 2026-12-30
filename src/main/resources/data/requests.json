@@ -1,0 +1,23 @@
+[
+  { "requestId": "req-001", "apiId": "api-001", "clientId": "client-a", "status": 200,
+    "tokenState": "VALID", "tokenScopes": ["orders.read"], "subscriptionKeyPresent": true, "requestsInLastMinute": 12 },
+  { "requestId": "req-005", "apiId": "api-008", "clientId": "client-b", "status": 403,
+    "tokenState": "VALID", "tokenScopes": ["profiles.read"], "subscriptionKeyPresent": false, "requestsInLastMinute": 3 },
+  { "requestId": "req-006", "apiId": "api-008", "clientId": "client-b", "status": 429,
+    "tokenState": "VALID", "tokenScopes": ["profiles.read", "profiles.write"], "subscriptionKeyPresent": false, "requestsInLastMinute": 14 },
+
+  { "requestId": "req-002", "apiId": "api-001", "clientId": "client-c", "status": 401,
+    "tokenState": "VALID", "tokenScopes": ["orders.read"], "subscriptionKeyPresent": false, "requestsInLastMinute": 12 },
+  { "requestId": "req-004", "apiId": "api-006", "clientId": "client-a", "status": 403,
+    "tokenState": "VALID", "tokenScopes": ["profiles.read", "profiles.write"], "subscriptionKeyPresent": true, "requestsInLastMinute": 14 },
+
+  { "requestId": "req-003", "apiId": "api-008", "clientId": "client-b", "status": 401,
+    "tokenState": "EXPIRED", "tokenScopes": ["profiles.read"], "subscriptionKeyPresent": false, "requestsInLastMinute": 3 },
+  { "requestId": "req-007", "apiId": "api-001", "clientId": "client-b", "status": 401,
+    "tokenState": "MISSING", "tokenScopes": [], "subscriptionKeyPresent": true, "requestsInLastMinute": 3 },
+  { "requestId": "req-008", "apiId": "api-001", "clientId": "client-a", "status": 403,
+    "tokenState": "VALID", "tokenScopes": ["orders.read"], "subscriptionKeyPresent": true, "requestsInLastMinute": 14 },
+  { "requestId": "req-009", "apiId": "api-001", "clientId": "client-a", "status": 500,
+    "tokenState": "VALID", "tokenScopes": ["orders.read"], "subscriptionKeyPresent": true, "requestsInLastMinute": 5 }
+
+]

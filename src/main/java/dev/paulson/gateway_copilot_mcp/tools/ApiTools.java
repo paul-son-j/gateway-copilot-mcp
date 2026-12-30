@@ -2,8 +2,10 @@ package dev.paulson.gateway_copilot_mcp.tools;
 
 import dev.paulson.gateway_copilot_mcp.model.ApiDefinition;
 import dev.paulson.gateway_copilot_mcp.model.ApiPolicyView;
+import dev.paulson.gateway_copilot_mcp.model.RejectionExplanation;
 import dev.paulson.gateway_copilot_mcp.repository.ApiRepository;
 import dev.paulson.gateway_copilot_mcp.services.ApiPolicyService;
+import dev.paulson.gateway_copilot_mcp.services.RejectionService;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.ai.mcp.annotation.McpTool;
@@ -18,11 +20,12 @@ public class ApiTools {
     private static final Logger log = LoggerFactory.getLogger(ApiTools.class);
 
     private final ApiRepository apiRepository;
-
+    private final RejectionService rejectionService;
     private final ApiPolicyService apiPolicyService;
 
-    public ApiTools(ApiRepository apiRepository, ApiPolicyService apiPolicyService){
+    public ApiTools(ApiRepository apiRepository, RejectionService rejectionService, ApiPolicyService apiPolicyService){
         this.apiRepository = apiRepository;
+        this.rejectionService = rejectionService;
         this.apiPolicyService = apiPolicyService;
     }
 
@@ -42,5 +45,12 @@ public class ApiTools {
 
         return apiPolicyService.getApiById(apiId);
 
+    }
+
+    @McpTool(description = "Explain why a gateway request failed: which policy blocked it, " +
+            "the reason and how to fix it. Use when the user gives a request id or asks why a call got a" +
+            " 401, 403 or 429.")
+    public RejectionExplanation explain_rejection(String requestId){
+        return rejectionService.explainRejection(requestId);
     }
 }
